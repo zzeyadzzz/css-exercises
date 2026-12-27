@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+
+.odd{
+    background-color: #ff8fc3;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#num2{
+    color: #0011ff;
+    font-size: 36px;
+}
+
+.cool{
+    font-size: 24px;
+}
+
+#num4{
+    background-color:#69f864c7 ;
+    font-weight: bold;
+}

@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+
+.sb1,
+.sb2 {
+    font-size: 28px;
+    font-family: Helvetica , "Times New Roman" , sans-serif;
+}
+
+.sb1{
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.sb2{
+    background-color:#ffea00;
+}
